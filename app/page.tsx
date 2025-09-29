@@ -1,14 +1,12 @@
-import { Metadata } from "next";
+import { Metadata } from 'next';
+
+import ApiDemo from '@/components/demo/api-demo';
 
 export const metadata: Metadata = {
-  title: "Smart Ticket FE",
-  description: "Front End for Smart Ticket Application",
+  title: 'Smart Ticket FE - API Demo',
+  description: 'Demo tích hợp Zustand, React Query và Axios',
 };
 
 export default function Home() {
-  return (
-    <div className="flex items-center justify-center h-screen text-4xl font-bold">
-      Smart Ticket FE
-    </div>
-  );
+  return <ApiDemo />;
 }
